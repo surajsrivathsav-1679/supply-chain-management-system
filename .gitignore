@@ -1,0 +1,22 @@
+# Compiled class files
+out/
+*.class
+
+# Local database credentials (keep db.properties.example tracked)
+config/db.properties
+
+# Runtime logs
+logs/
+*.log
+
+# IDE metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+nbproject/private/
+
+# OS files
+.DS_Store
+Thumbs.db
